@@ -9,7 +9,7 @@ function cobrar(tarjetaObj, monto) {
     if (tarjetaObj.bloqueada) {
         return "Tarjeta Bloqueada";
     } else if (monto > tarjetaObj.saldo) {
-        return "Fondos Insuficientes";
+        return "Fondos Insuficientes";    
     } else {
         tarjetaObj.saldo = tarjetaObj.saldo - monto;
     }
